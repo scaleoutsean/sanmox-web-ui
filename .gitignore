@@ -1,0 +1,10 @@
+.env
+proxmox-api
+*.md
+swagger-12.1x.json
+reference
+.venv
+web/node_modules/
+web/dist/
+web/.env
+web/ssh-key
